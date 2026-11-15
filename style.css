@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;1,100;1,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
 
 *, *::before, *::after {
   box-sizing: border-box;
@@ -7,12 +7,12 @@
 }
 
 body {
-  font-family: "Roboto", Helvetica, Arial, sans-serif;
-  font-weight: 300;
-  font-size: 1.2rem;
+  font-family: Lato, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 11pt;
   color: #f3ede0;
   background-color: #1f3d2f;
-  line-height: 1.65;
+  line-height: 1.6667;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -21,30 +21,53 @@ body {
 /* ── Header ── */
 header {
   display: flex;
-  align-items: baseline;
-  justify-content: flex-end;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
   max-width: 780px;
+  width: 100%;
   margin: 0 auto;
   padding: 1.1rem 1.5rem;
   border-bottom: 1px solid #c5d4c8;
 }
 
-nav {
-  display: flex;
-  gap: 1.5rem;
-}
-
-nav a {
-  font-size: 1.05rem;
-  font-weight: 100;
+.site-name {
+  font-size: 19pt;
+  font-weight: 300;
+  letter-spacing: 1px;
+  line-height: 1.3;
   text-decoration: none;
   color: #f3ede0;
 }
 
-nav a:hover,
+nav {
+  display: flex;
+}
+
+nav a {
+  padding: 11.5px 12px 11.5px 4px;
+  font-size: 12pt;
+  font-weight: 300;
+  line-height: 1.21;
+  white-space: nowrap;
+  text-decoration: none;
+  color: rgba(243, 237, 224, 0.64);
+}
+
+nav a:hover {
+  color: #f3ede0;
+  opacity: 1;
+}
+
 nav a[aria-current="page"] {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  color: #f3ede0;
+  font-weight: 700;
+}
+
+@media (max-width: 520px) {
+  .site-name {
+    font-size: 15pt;
+  }
 }
 
 /* ── Horse game ── */
@@ -134,14 +157,15 @@ section:last-child {
 }
 
 h1 {
-  font-size: 2.1rem;
-  font-weight: 100;
+  font-size: clamp(1.9rem, 6vw, 2.25rem);
+  font-weight: 300;
+  letter-spacing: 2px;
   margin-bottom: 0.35rem;
-  line-height: 1.15;
+  line-height: 1;
 }
 
 .name-note {
-  font-weight: 100;
+  font-weight: 300;
   font-size: 1.25rem;
   color: #e8e1cf;
   margin-bottom: 0;
@@ -152,7 +176,8 @@ h1 {
 }
 
 p {
-  font-size: 1.1rem;
+  font-size: 11pt;
+  line-height: 1.6667;
   color: #e8e1cf;
 }
 
@@ -172,6 +197,14 @@ p {
 
 .about-text p {
   margin: 0;
+}
+
+.experience {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 11pt;
+  line-height: 1.6667;
+  color: #e8e1cf;
 }
 
 a {
@@ -275,7 +308,7 @@ a.project-tile:hover {
   padding: 0 0.8rem;
   color: #f3ede0;
   font-size: 1.45rem;
-  font-weight: 100;
+  font-weight: 300;
   text-align: center;
   line-height: 1.25;
 }
@@ -296,7 +329,7 @@ a.project-tile:hover {
 
 .project-item h3 {
   font-size: 1.2rem;
-  font-weight: 100;
+  font-weight: 300;
   margin-bottom: 0.2rem;
 }
 
@@ -431,7 +464,7 @@ a.project-tile:hover {
 
 .chart-entry h3 {
   font-size: 1.2rem;
-  font-weight: 100;
+  font-weight: 300;
   margin-bottom: 0.25rem;
 }
 
